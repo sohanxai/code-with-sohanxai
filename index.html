@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sohan Akare - Plant Website</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LEFT -->
+  <div class="left">
+
+    <div class="logo">
+      <h2>SA</h2>
+      <p>SOHAN AKARE</p>
+    </div>
+
+    <div class="content">
+
+      <h1>
+        Add plants to <br>
+        your living space
+      </h1>
+
+      <p>
+        Plants are an inexpensive means to accessorizing your space and adding color and texture.
+      </p>
+
+      <button>LEARN MORE</button>
+
+    </div>
+
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+
+    <div class="image-section">
+      <img id="slider" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1400&auto=format&fit=crop">
+    </div>
+
+    <div class="green-box">
+
+      <h2>Where can I find ideas for small rooms?</h2>
+
+      <div class="line"></div>
+
+      <p>
+        They can absorb pollutants and remove harmful gases from the air.
+        No home should be without these wonderful greens!
+      </p>
+
+      <div class="arrows">
+        <div class="circle" onclick="prevImage()">&#8592;</div>
+        <div class="middle-line"></div>
+        <div class="circle" onclick="nextImage()">&#8594;</div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer-credit">
+  Designed & Built by <span>Sohan Akare</span>
+</div>
+
+<script>
+const images = [
+"https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1400&auto=format&fit=crop",
+"https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1400&auto=format&fit=crop",
+"https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1400&auto=format&fit=crop",
+"https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?q=80&w=1400&auto=format&fit=crop"
+];
+
+let current = 0;
+const slider = document.getElementById("slider");
+
+function nextImage(){
+  current = (current + 1) % images.length;
+  slider.src = images[current];
+}
+
+function prevImage(){
+  current = (current - 1 + images.length) % images.length;
+  slider.src = images[current];
+}
+</script>
+
+</body>
+</html>
